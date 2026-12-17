@@ -1,2 +1,2 @@
 # databricks-demo-fastapi-app
-FastAPI application deployed on Databricks Apps
+This FastAPI application is deployed on Databricks Apps
